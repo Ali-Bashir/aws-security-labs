@@ -20,7 +20,7 @@ One CloudFormation stack (`sts-scoped-credentials-lab.yaml`):
 |---|---|
 | VpcId, SubnetId | A VPC and subnet for the workspace and endpoints |
 | VpcCidr | Used to allow HTTPS from the VPC to the endpoints |
-| RouteTableId | Optional. Set it to create the free S3 gateway endpoint (needed for `dnf` updates without internet) |
+| RouteTableId | Optional. Set it to create the free S3 gateway endpoint (needed for the S3 probe tests and for `dnf` updates, because there is no internet path) |
 | InstanceType | `t3.micro` (default), `t3.small`, `t4g.micro` (if you choose `t4g.micro`, use an arm64 AMI parameter) |
 | LatestAmiId | SSM parameter for the AL2023 AMI |
 
@@ -73,3 +73,7 @@ See the article for the full table and CloudTrail evidence. The original run use
 ## Licence
 
 MIT, see the LICENSE file in the repository root.
+
+## Evidence
+
+Redacted screenshots from the run are in [`images/`](images/): the escape attempts, the fourth-layer rejection, the hardened-policy test, and the two CloudTrail events (`GetScopedCredentials` and the escaping `AssumeRole`). Account IDs, IP addresses and session tokens are blacked out. The architecture diagram is `images/escape-diagram.png` (SVG source alongside).
