@@ -7,7 +7,6 @@ Hands-on, reproducible labs that accompany my AWS security articles. Each folder
 | Lab | What it tests | Article |
 |---|---|---|
 | [sts-scoped-credentials-escape-tests](sts-scoped-credentials-escape-tests/) | What an STS `GetScopedCredentials` session can and cannot do, including the case where `sts:AssumeRole` lets it escape | Link to be added |
-| [waf-count-to-block](https://github.com/Ali-Bashir/aws-waf-count-to-block-lab) | Moving AWS WAF managed rules from Count to Block (separate repository) | Link to be added |
 
 ## Author
 
